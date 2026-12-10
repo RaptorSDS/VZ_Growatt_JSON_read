@@ -5,7 +5,7 @@ set -e
 
 # Script: Growatt_JSON_read.sh
 # Author: Tobias Baumann aka RaptorSDS
-# License: MIT
+# License: PolyForm Noncommercial 1.0.0 (siehe LICENSE)
 # with help of OpenAI GPT-3.5
 
 
