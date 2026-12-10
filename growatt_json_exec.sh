@@ -6,7 +6,7 @@ set -e
 
 # Script: Growatt_JSON_exec.sh
 # Author: Tobias Baumann aka RaptorSDS
-# License: MIT
+# License: PolyForm Noncommercial 1.0.0 (siehe LICENSE)
 # with help of OpenAI GPT-3.5 and VZlogger Group
 # idee by script for KOSTAL_Pico JSON VZlogger exec 
 

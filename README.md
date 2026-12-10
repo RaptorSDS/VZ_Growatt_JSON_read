@@ -2,7 +2,7 @@
 
 ![Shell](https://img.shields.io/badge/shell-bash-4EAA25?logo=gnubash&logoColor=white)
 ![Volkszähler](https://img.shields.io/badge/Volksz%C3%A4hler-Middleware-blue)
-![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)
+![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange.svg)
 
 Bash-Skripte, die den JSON-Statusblock eines **Growatt-Wechselrichters** über einen umgeflashten WiFi-Stick auslesen und die Werte an die **[Volkszähler](https://volkszaehler.org)**-Datenbank übergeben.
 
@@ -193,5 +193,12 @@ sudo systemctl restart vzlogger
 
 ## Lizenz
 
-Veröffentlicht unter der [MIT-Lizenz](LICENSE).
-© 2023 Tobias Baumann aka **RaptorSDS**
+Copyright © 2023-2026 Tobias ([@RaptorSDS](https://github.com/RaptorSDS)).
+
+Dieses Projekt steht unter der **[PolyForm Noncommercial License 1.0.0](LICENSE)**:
+
+- ✅ privat nutzen, ändern, weitergeben, für Hobby, Bildung, Forschung und gemeinnützige Zwecke
+- ✅ Bedingung: der Hinweis auf den Ersteller (`Required Notice` in [LICENSE](LICENSE)) muss bei jeder Weitergabe erhalten bleiben
+- ❌ keine kommerzielle Nutzung (z. B. Verkauf, Beilage zu verkaufter Hardware, Einbau in kommerzielle Produkte)
+
+Für eine kommerzielle Nutzung bitte vorher den Ersteller fragen.
